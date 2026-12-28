@@ -1,6 +1,6 @@
 cask "skills-shop" do
-  version "0.2.0"
-  sha256 "569643205c7ce021b734ed74c37ce39699f3e93b3ff5ecfbb594d304fcd4677d"
+  version "0.2.1"
+  sha256 "c4a3a09c8db6a5485ac5d0d366453fe165c616bd1151a5efc7ca8b0b08de4f1e"
 
   url "https://github.com/saltmicom/ss_release/releases/download/v#{version}/skills-shop_aarch64.dmg"
   name "Saltmi"
