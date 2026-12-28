@@ -1,6 +1,6 @@
-# Skills Shop Homebrew Tap
+# Saltmi Homebrew Tap
 
-Official Homebrew tap for [Skills Shop](https://skills.shop/).
+Official Homebrew tap for [Saltmi](https://saltmi.com/) — Everyday essentials for AI agents.
 
 ## Install
 
