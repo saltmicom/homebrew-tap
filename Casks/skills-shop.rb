@@ -5,7 +5,7 @@ cask "skills-shop" do
   url "https://github.com/saltmicom/ss_release/releases/download/v#{version}/skills-shop_aarch64.dmg"
   name "Skills Shop"
   desc "Local library for discovering and syncing AI agent skills"
-  homepage "https://skills.shop/"
+  homepage "https://saltmi.com/"
 
   auto_updates true
   depends_on arch: :arm64
