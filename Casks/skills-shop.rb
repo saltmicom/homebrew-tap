@@ -1,6 +1,6 @@
 cask "skills-shop" do
-  version "0.2.1"
-  sha256 "c4a3a09c8db6a5485ac5d0d366453fe165c616bd1151a5efc7ca8b0b08de4f1e"
+  version "0.3.0"
+  sha256 "412d365bf3baf9322ef0c43ccd17134cceaac10f82664a1a4ef984fcb3b3b305"
 
   url "https://github.com/saltmicom/ss_release/releases/download/v#{version}/skills-shop_aarch64.dmg"
   name "Saltmi"
@@ -10,5 +10,5 @@ cask "skills-shop" do
   auto_updates true
   depends_on arch: :arm64
 
-  app "Skills Shop.app"
+  app "Saltmi.app"
 end
